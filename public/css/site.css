@@ -310,3 +310,32 @@ figcaption a { font: 400 12px var(--mono); color: var(--faint); text-underline-o
 .legal-text strong { color: var(--ink); font-weight: 600; }
 .legal-text a { color: var(--ink); text-underline-offset: 3px; overflow-wrap: anywhere; }
 .legal-text pre { white-space: pre-wrap; font: 400 14px/1.65 var(--mono); color: var(--body); background: var(--surface); border: 1px solid var(--line); padding: clamp(16px, 3vw, 28px); margin: 18px 0; }
+
+/* ---------- Widerrufsfunktion auf /widerruf ---------- */
+.wf { hyphens: manual; -webkit-hyphens: manual; }
+.wf [hidden] { display: none; }
+.wf button { border: 0; cursor: pointer; }
+.wf-btn { margin-top: 24px; }
+.wf-btn::after { content: none; }
+.wf-btn:focus-visible { outline-offset: -6px; }
+.wf-btn[aria-disabled="true"] { background: var(--tint); color: var(--muted); cursor: progress; }
+.wf-box { margin-top: 24px; background: var(--surface); border: 1px solid var(--line); padding: clamp(18px, 4vw, 32px); }
+.legal-text .wf-box h3 { margin: 0 0 8px; }
+.wf-box h3:focus { outline: none; }
+.wf-feld { margin-top: 20px; }
+.wf-feld label { display: block; font: 600 14px/1.5 var(--mono); color: var(--ink); }
+.wf-optional { font-weight: 400; color: var(--muted); }
+.wf-feld input, .wf-feld select { display: block; width: 100%; min-height: 48px; margin-top: 6px; padding: 10px 12px; font: 400 17px/1.4 var(--serif); color: var(--ink); background: var(--bg); border: 1px solid var(--muted); border-radius: 0; }
+.wf-feld [aria-invalid="true"] { border: 2px solid var(--accent-dark); }
+.legal-text .wf-fehler { margin-top: 6px; font: 600 14px/1.5 var(--mono); color: var(--accent-dark); }
+.wf-falle { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.wf-liste { margin: 16px 0 0; }
+.wf-liste div { padding: 12px 0; border-top: 1px solid var(--line); }
+.wf-liste dt { font: 500 13px/1.5 var(--mono); color: var(--muted); }
+.wf-liste dd { margin: 2px 0 0; font-size: 17px; line-height: 1.5; color: var(--ink); overflow-wrap: anywhere; }
+.wf-meldung { margin-top: 16px; padding: 14px 16px; background: var(--bg); border-left: 4px solid var(--accent-dark); }
+.wf-aktionen { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 24px; margin-top: 24px; }
+.wf-aktionen .wf-btn { margin-top: 0; }
+.wf-link { min-height: 44px; padding: 0; background: none; font: 500 14px var(--mono); color: var(--ink); text-decoration: underline; text-underline-offset: 4px; }
+.legal-text .wf-status:not(:empty) { margin-top: 14px; font: 500 14px/1.5 var(--mono); }
+@container (max-width: 560px) { .wf-btn { width: 100%; padding: 0 12px; } }
